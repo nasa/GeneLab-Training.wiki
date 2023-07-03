@@ -55,7 +55,7 @@ The scheduled breaks for each day are:
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | Miscellaneous/catch-up time if needed |
 | 1:00 pm - 2:00 pm | Lunch |
-| 2:00 pm - 3:00 pm | Discussion of ACCESS Cloud-computing Resources |
+| 2:00 pm - 3:00 pm | [Discussion of utilizing ACCESS Cloud-computing Resources](GL4U-ACCESS-Request-and-Setup-for-Amplicon-Materials) |
 
 ---
 
