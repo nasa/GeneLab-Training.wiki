@@ -17,7 +17,7 @@ The scheduled breaks for each day are:
 #### <a name="10"></a> Monday, 10 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:30 am - 10:00 am | Refreshments |
+| 9:15 am - 10:00 am | Refreshments |
 | 10:00 am - 11:30 am | **GL4U Intro** <br> [NASA Space Biology/OSDR/GeneLab Intro Lecture (pdf)](https://figshare.com/ndownloader/files/41445585) |
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | **GL4U Intro** <br> [Short-read Sequencing Overview Lecture (pdf)](https://figshare.com/ndownloader/files/41445588) <br> [Command-Line, R, Jupyter Intro Lecture (pdf)](https://figshare.com/ndownloader/files/41445582) |
@@ -28,7 +28,7 @@ The scheduled breaks for each day are:
 #### <a name="11"></a> Tuesday, 11 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:30 am - 10:00 am | Refreshments |
+| 9:15 am - 10:00 am | Refreshments |
 | 10:00 am - 11:30 am | **GL4U Intro** <br> Intro Notebooks continued |
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | **GL4U Amplicon Seq** <br> [Amplicon Sequencing Overview Lecture (pdf)](https://figshare.com/ndownloader/files/41445657) |
@@ -39,7 +39,7 @@ The scheduled breaks for each day are:
 #### <a name="12"></a> Wednesday, 12 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:30 am - 10:00 am | Refreshments |
+| 9:15 am - 10:00 am | Refreshments |
 | 10:00 am - 11:30 am | **GL4U Amplicon Seq** <br> Amplicon Sequencing Notebooks continued|
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | **GL4U Amplicon Seq** <br> Amplicon Sequencing Notebooks continued |
@@ -50,7 +50,7 @@ The scheduled breaks for each day are:
 #### <a name="13"></a> Thursday, 13 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:30 am - 10:00 am | Refreshments |
+| 9:15 am - 10:00 am | Refreshments |
 | 10:00 am - 11:30 am | Miscellaneous/catch-up time if needed |
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | Miscellaneous/catch-up time if needed |
