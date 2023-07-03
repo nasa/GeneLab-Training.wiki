@@ -82,11 +82,11 @@ To do this, log into [JetStream2](https://jetstream2.exosphere.app/exosphere/hom
 
 After it is present on [JetStream2](https://jetstream2.exosphere.app/exosphere/home) when you are logged in, then go to this support page to build an email as described next: https://jetstream2.exosphere.app/exosphere/getsupport
 
-Select the button for "An Allocation", then modify the following text to specific your specific allocation (which you can get from [this ACCESS page](https://allocations.access-ci.org/requests), and how many concurrent instances you will need (an instance is a computer, so 1 for each planned participant):
+Select the button for "An Allocation", then modify the following text to specific your specific allocation (which you can get from [this ACCESS page](https://allocations.access-ci.org/requests)) and how many concurrent instances you will need (an instance is a computer, so 1 for each planned participant):
 
 > Hi there,
 > 
-> We plan to use this allocation (<YOUR ALLOCATION ID>) with <YOUR TOTAL STUDENTS/PARTICIPANTS> concurrent m3.medium instances for a bioinformatics course we are running.
+> We plan to use this allocation (\<YOUR ALLOCATION ID\>) with <YOUR TOTAL STUDENTS/PARTICIPANTS> concurrent m3.medium instances for a bioinformatics course we are running.
 > 
 > Could you please help with increasing the allotted quotas so that we will be able to run up to <YOUR TOTAL STUDENTS/PARTICIPANTS> m3.medium instances concurrently on this allocation, including cores, ram, volume, ports, available IP addresses, and whatever else would be required? 
 > 
