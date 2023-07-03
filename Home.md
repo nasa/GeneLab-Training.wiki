@@ -1,1 +1,14 @@
+# Welcome to the NASA GeneLab-Training wiki!
 
+<img src="https://github.com/nasa/GeneLab-Training/blob/main/NASA_GeneLab_logo-2019.png"/>
+<br>
+<br>
+
+> The primary github repository for GeneLab-Training lives [here](https://github.com/nasa/GeneLab-Training).
+
+This wiki currently holds information regarding specific training bootcamps [GeneLab for Colleges and Universities (GL4U)](https://github.com/nasa/GeneLab-Training/tree/main/GL4U) has run or is running. As we are in progress of organizing things, some prior GL4U bootcamps have their information organized in the primary github repository [here](https://github.com/nasa/GeneLab-Training/tree/main/GL4U).
+
+## GL4U Bootcamps  
+- [2023 CSULA Amplicon Sequencing](GL4U-2023-CSULA-Amplicon-Sequencing-Bootcamp)  
+
+---
