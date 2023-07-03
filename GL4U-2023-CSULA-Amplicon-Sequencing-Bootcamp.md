@@ -1,6 +1,16 @@
 <h1>Welcome to the main page for the GL4U CSULA 2023 Amplicon Sequencing Bootcamp!</h1>
 
-This course takes place Monday, 10-Jul-2023 to Thursday, 13-Jul-2023 in-person at CSULA. 😊
+This course takes place Monday, 10-Jul-2023 to Thursday, 13-Jul-2023 in-person at CSULA 😊
+
+The course utilizes lectures and hands-on coding in Jupyter Notebooks. It begins with a GL4U General Introduction which includes covering NASA Space Biology, the Open-Science Data Repository (OSDR), GeneLab, and key foundational skills and concepts related to bioinformatics and working with sequencing data. Then it moves onto the GL4U Amplicon Sequencing module which provides an overview of what amplicon sequencing is and then works through typical processing and analysis of an amplicon dataset.
+
+Lecture materials will be linked in the schedule below ahead of time, while Jupyter notebooks will be linked after we go through them together.
+
+### Schedule Links
+- [10 July - Monday](#10)
+- [11 July - Tuesday](#11)
+- [12 July - Wednesday](#12)
+- [13 July - Thursday](#13)
 
 ---
 
