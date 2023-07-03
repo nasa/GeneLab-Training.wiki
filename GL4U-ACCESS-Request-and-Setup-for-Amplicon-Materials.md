@@ -76,13 +76,13 @@ For the appropriate allocation, select "Choose New Action", then "Exchange". On 
 
 ## Requesting an increase in allotted quotas
 
-The starting allotted quotas will only allow up to maybe 10 concurrent instances to be created (this may vary, and would need to be checked when attempting to create an instance as described below). If you are going to have more than that actively participating, you need to submit a request to increase the allotted quotas. 
+The starting allotted quotas will typically only allow up to maybe 10 concurrent instances to be created. If you are going to have more than that actively participating, you need to submit a request to increase the allotted quotas. 
 
 To do this, log into [JetStream2](https://jetstream2.exosphere.app/exosphere/home) using the same identity authentication as used above to log in to ACCESS, then click "Add allocation", then "Add ACCESS Account", then once verified, select the allocation to be added to JetStream2.
 
 After it is present on [JetStream2](https://jetstream2.exosphere.app/exosphere/home) when you are logged in, then go to this support page to build an email as described next: https://jetstream2.exosphere.app/exosphere/getsupport
 
-Select the button for "An Allocation", then modify the following text to specific your specific allocation (which you can get from [this ACCESS page](https://allocations.access-ci.org/requests)) and how many concurrent instances you will need (an instance is a computer, so 1 for each planned participant):
+Select the button for "An Allocation", then modify the following text to specific your specific allocation (e.g., "BIO######", which you can get from [this ACCESS page](https://allocations.access-ci.org/requests)) and how many concurrent instances you will need (an instance is a computer, so 1 for each planned participant):
 
 > Hi there,
 > 
