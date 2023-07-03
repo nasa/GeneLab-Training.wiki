@@ -1,9 +1,13 @@
 <h1>Welcome to the main page for the GL4U CSULA 2023 Amplicon Sequencing Bootcamp!</h1>
 
-This course takes place Monday, 10-Jul-2023 to Thursday, 13-Jul-2023 in-person at CSULA 😊
+This course takes place Monday, 10-Jul-2023 to Thursday, 13-Jul-2023 in-person at CSULA. 😊
+
+---
 
 ## Accessing our cloud computers
 Links to accessing our cloud computers during the course can be found on [this page](GL4U-2023-CSULA-Cloud-Links).
+
+---
 
 ## Schedule 
 
