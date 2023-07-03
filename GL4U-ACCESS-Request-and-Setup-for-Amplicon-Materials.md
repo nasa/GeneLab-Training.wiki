@@ -136,6 +136,11 @@ bootcmd:
   # have this here and in runcmd so if shelved and restarted it should launch juypter again (here alone didn't work for me)
   - sudo -u gl4u -H sh -c "bash /opt/jupyter-boot.sh"
 runcmd:
+  # downloading and unpacking notebooks
+  - sudo -u gl4u -H sh -c "curl -L -o ~/GL4U-2023-amplicon-bootcamp-notebooks.zip https://figshare.com/ndownloader/files/41446014"
+  - sudo -u gl4u -H sh -c "unzip ~/GL4U-2023-amplicon-bootcamp-notebooks.zip -d ~/"
+  - sudo -u gl4u -H sh -c "rm ~/GL4U-2023-amplicon-bootcamp-notebooks.zip"
+  # next is launching jupyter lab
   - sudo -u gl4u -H sh -c "bash /opt/jupyter-boot.sh"
   # this is sourced here to set the R kernel to be findable by jupyter (haven't gotten it to work any other way yet...)
   - sudo -u gl4u -H sh -c "bash -ic \". ~/.bashrc\""
