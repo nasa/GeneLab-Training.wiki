@@ -17,7 +17,7 @@ The process is detailed below, but all that is required for submitting a request
 - A couple of paragraphs providing an overview of the purpose (here for educational purposes) and how ACCESS would be used
 - A CV of the submitting PI
 
-#### Primary resources/terms
+#### Primary resources utilized
 
 - [**ACCESS**](https://access-ci.org/) - an NSF-funded program that we apply to in order to get cloud-computing resources
 - [**Jetstream2**](https://jetstream-cloud.org/) - one of the primary computing infrastructures ACCESS works with
@@ -184,7 +184,7 @@ The instances tend to build in just a few minutes. You can see the status indica
 
 ---
 
-## Creating links for participants
+## Creating links for participants to access their instances
 
 Each instance has its own IP address, and that IP address can be used to provide a link to the participants to access their own cloud-computing environment through a web-browser. The below examples are with the mock IP address "XXX.XXX.XXX.XX", so you would need to alter that for each individual IP, but this is what the links would look like:
 
