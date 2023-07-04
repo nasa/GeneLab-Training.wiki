@@ -28,7 +28,7 @@ The process is detailed below, but all that is required for submitting a request
 ## Requesting resources
 
 ### 1. Login to ACCESS
-Click to Login to ACCESS at the top right of this page https://access-ci.org/. There is no account creation step here, but rather you can choose from a few methods to authenticate your identity, such as ORCID or Google. You also may need to set up 
+Click to Login to ACCESS at the top right of this page https://access-ci.org/. There is no account creation step here, but rather you can choose from a few methods to authenticate your identity, such as ORCID or Google. You also may need to set up dual-factor authentication.
 
 
 ### 2. Submit a request
