@@ -1,4 +1,4 @@
-<h1>Welcome to the main page for the GeneLab for Colleges and Universities (GL4U) Amplicon Sequencing Bootcamp 2023 Pilot taking place at California State University, Los Angeles (CSULA)!</h1>
+<h2>Welcome to the main page for the GeneLab for Colleges and Universities (GL4U) Amplicon Sequencing Bootcamp 2023 Pilot taking place at California State University, Los Angeles (CSULA)!</h2>
 
 This course takes place Monday, 10-Jul-2023 to Thursday, 13-Jul-2023 in-person at CSULA 😊
 
