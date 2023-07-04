@@ -11,7 +11,7 @@
 ---
 
 ## Summary
-[ACCESS](https://access-ci.org/) is an NSF-funded resource that can provide cloud computing for research and educational purposes. If you are an educator that wants to run the GL4U Amplicon bootcamp for your class, this page will help walk you through the process of requesting resources and then how to utilize them. If you have any questions or hit any problems, please don't hesitate to reach out to Mike.Lee@nasa.gov for help 🙂
+[ACCESS](https://access-ci.org/) is an NSF-funded resource that can provide cloud computing for research and educational purposes. If you are an educator that wants to run the GL4U: Amplicon Seq 2023 bootcamp for your class, this page will help walk you through the process of requesting resources and then how to utilize them. If you have any questions or hit any problems, please don't hesitate to reach out to Mike.Lee@nasa.gov for help 🙂
 
 The process is detailed below, but all that is required for submitting a request is filling out a form that includes:
 - A couple of paragraphs providing an overview of the purpose (here for educational purposes) and how ACCESS would be used
