@@ -1,4 +1,4 @@
-This page holds links for accessing the cloud computers we will be using throughout the course.
+This page holds links for accessing the cloud computers we will be using throughout the bootcamp.
 
 ---
 > **Thanks to ACCESS and Jetstream2!**  
