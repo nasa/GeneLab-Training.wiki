@@ -1,3 +1,3 @@
 - [**Home**](home)
 - **GL4U Bootcamps**
-  - [2023 CSULA Amplicon](GL4U-2023-CSULA-Amplicon-Sequencing-Bootcamp)
+  - [GL4U: Amplicon Seq 2023 Pilot at CSULA](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Sequencing-Bootcamp-2023-Pilot-at-CSULA)
