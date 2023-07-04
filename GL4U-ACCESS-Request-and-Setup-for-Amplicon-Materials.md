@@ -3,7 +3,7 @@
 - [Summary](#summary)
 - [Requesting resources](#requesting-resources)
 - [Transferring credits](#transferring-credits)
-- [Requesting an increase in allotted quotas](requesting-an-increase-in-allotted-quotas)
+- [Requesting an increase in allotted quotas](#requesting-an-increase-in-allotted-quotas)
 - [Setting up instances](#setting-up-instances)
 - [Creating links for participants](#creating-links-for-participants)
 - [Deleting instances](#deleting-instances)
