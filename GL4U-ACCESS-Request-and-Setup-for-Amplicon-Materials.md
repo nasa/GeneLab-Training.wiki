@@ -5,7 +5,7 @@
 - [Transferring credits](#transferring-credits)
 - [Requesting an increase in allotted quotas](#requesting-an-increase-in-allotted-quotas)
 - [Setting up instances](#setting-up-instances)
-- [Creating links for participants](#creating-links-for-participants)
+- [Creating links for participants](#creating-links-for-participants-to-access-their-instances)
 - [Deleting instances](#deleting-instances)
 
 ---
