@@ -58,7 +58,7 @@ The scheduled breaks for each day are:
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | **GL4U: Amplicon Seq** <br> Amplicon Sequencing Notebooks continued |
 | 1:00 pm - 2:00 pm | Lunch |
-| 2:00 pm - 3:00 pm | **GL4U: Amplicon Seq** <br> [Amplicon Sequencing Processing and Analysis Appendix Lecture (pdf)](https://figshare.com/ndownloader/files/41447307) |
+| 2:00 pm - 3:00 pm | **GL4U: Amplicon Seq** <br> [Amplicon Sequencing Processing and Analysis Appendix Lecture (pdf)](https://figshare.com/ndownloader/files/41448186) |
 | 3:00 pm - | Informal discussion |
 
 #### <a name="13"></a> Thursday, 13 July
