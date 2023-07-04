@@ -42,10 +42,10 @@ There you will need to enter a few things. An example of each is presented below
 > Running an Amplicon Sequencing Bioinformatics Course
 
 #### Public Overview 
-> General overview
+> General overview  
 > I am a professor and would like to utilize the NASA GeneLab (https://genelab.nasa.gov/) GeneLab for Colleges and Universities (GL4U; https://github.com/nasa/GeneLab-Training/tree/main/GL4U) amplicon sequencing training materials with my students. This will likely take place over just a week or two, and an EXPLORE ACCESS allocation would provide sufficient resources to be able to provide the same computing environment to all participants.
 > 
-> How I plan to use ACCESS
+> How I plan to use ACCESS  
 > I intend to use Indiana Jetstream2, managed through the Exosphere website, and to create individual m3.medium instances for each participant based off the publicly available "GL4U-amplicon" image.
 >
 > Thank you for your consideration and any help!
