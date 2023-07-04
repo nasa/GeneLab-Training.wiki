@@ -15,7 +15,7 @@ Lecture materials are linked in the schedule below, while Jupyter notebooks will
 ---
 
 ## Accessing the [NSF ACCESS](https://access-ci.org/) cloud computers
-Links to accessing the National Science Foundation (NSF) Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) cloud computers that will be used during the bootcamp can be found on [this page](GL4U-2023-CSULA-Cloud-Links).
+Links to accessing the National Science Foundation (NSF) Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) cloud computers that will be used during the bootcamp can be found on [this page](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Seq-2023-Pilot-at-CSULA-Cloud-Links).
 
 ---
 
