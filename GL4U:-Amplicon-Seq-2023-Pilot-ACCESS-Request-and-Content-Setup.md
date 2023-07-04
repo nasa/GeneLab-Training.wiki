@@ -107,7 +107,7 @@ It is a lot, and the Jetstream2 folks are super-responsive to requests for help,
 Log into [JetStream2](https://jetstream2.exosphere.app/exosphere/home), select the appropriate allocation, then:
 
 - choose "Create" at the top-right, then "Instance"
-- select "By Image", select the text window to search by name, and search for GL4U-amplicon, and choose "Create Instance" on the "GL4U-amplicon" image
+- select "By Image", select the text window to search by name, and search for GL4U-amplicon-2023, and choose "Create Instance" on the "GL4U-amplicon-2023" image
   - give the instance a name, like "Amplicon-Course"
   - select "m3.medium"
   - move the slide to create as many instances as needed, if you need more than the max that can be created at one time, do this process in as many steps that are needed
