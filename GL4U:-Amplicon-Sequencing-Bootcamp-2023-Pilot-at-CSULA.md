@@ -67,7 +67,7 @@ The scheduled breaks for each day are:
 | 9:15 am - 10:00 am | Refreshments |
 | 10:00 am - 11:30 am | Miscellaneous/catch-up time if needed |
 | 11:30 am - 11:45 am | Break |
-| 11:45 am - 1:00 pm | Miscellaneous/catch-up time if needed |
+| 11:45 am - 1:00 pm | JPL Planetary Protection Seminar |
 | 1:00 pm - 2:00 pm | Lunch |
 | 2:00 pm - 3:00 pm | [Discussion of utilizing ACCESS Cloud-computing Resources](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Seq-2023-Pilot-ACCESS-Request-and-Content-Setup) |
 
