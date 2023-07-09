@@ -137,7 +137,7 @@ bootcmd:
   - sudo -u gl4u -H sh -c "bash /opt/jupyter-boot.sh"
 runcmd:
   # downloading and unpacking notebooks
-  - sudo -u gl4u -H sh -c "curl -L -o ~/GL4U-2023-amplicon-bootcamp-notebooks.zip https://figshare.com/ndownloader/files/41446014"
+  - sudo -u gl4u -H sh -c "curl -L -o ~/GL4U-2023-amplicon-bootcamp-notebooks.zip https://figshare.com/ndownloader/files/41500734"
   - sudo -u gl4u -H sh -c "unzip ~/GL4U-2023-amplicon-bootcamp-notebooks.zip -d ~/"
   - sudo -u gl4u -H sh -c "rm ~/GL4U-2023-amplicon-bootcamp-notebooks.zip"
   # next is launching jupyter lab
