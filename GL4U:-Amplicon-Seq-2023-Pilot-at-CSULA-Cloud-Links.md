@@ -16,6 +16,7 @@ This page holds links for accessing the cloud computers we will be using through
 | [Amanda Saravia-Butler](http://149.165.169.4:8000/lab/tree/00-overview.ipynb) | 149.165.169.4 |
 | [Anahy Garza](http://149.165.171.254:8000/lab/tree/00-overview.ipynb) | 149.165.171.254 |
 | [Angel Meza](http://149.165.174.127:8000/lab/tree/00-overview.ipynb) | 149.165.174.127 |
+| [Anna Simpson](http://149.165.155.118:8000/lab/tree/00-overview.ipynb) | 149.165.155.118 |
 | [Benny Lee](http://149.165.169.233:8000/lab/tree/00-overview.ipynb) | 149.165.169.233 |
 | [Brian Oakley](http://149.165.174.148:8000/lab/tree/00-overview.ipynb) | 149.165.174.148 |
 | [Carolina Perez](http://149.165.173.154:8000/lab/tree/00-overview.ipynb) | 149.165.173.154 |
@@ -31,6 +32,7 @@ This page holds links for accessing the cloud computers we will be using through
 | [James Araiza](http://149.165.175.201:8000/lab/tree/00-overview.ipynb) | 149.165.175.201 |
 | [Janette Dzul](http://149.165.172.125:8000/lab/tree/00-overview.ipynb) | 149.165.172.125 |
 | [Jenifer Alvarez Isidoro](http://149.165.168.74:8000/lab/tree/00-overview.ipynb) | 149.165.168.74 |
+| [Lisa Guan](http://149.165.155.85:8000/lab/tree/00-overview.ipynb) | 149.165.155.85 |
 | [Maricarmen Amador](http://149.165.172.188:8000/lab/tree/00-overview.ipynb) | 149.165.172.188 |
 | [Maritza Lopez](http://149.165.169.196:8000/lab/tree/00-overview.ipynb) | 149.165.169.196 |
 | [Mike Lee](http://149.165.170.17:8000/lab/tree/00-overview.ipynb) | 149.165.170.17 |
