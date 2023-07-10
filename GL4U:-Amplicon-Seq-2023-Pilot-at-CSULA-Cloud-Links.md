@@ -11,8 +11,42 @@ This page holds links for accessing the cloud computers we will be using through
 
 | Name | IP |
 |---|:---:|
+| [Aaron Cruz](http://149.165.171.243:8000/lab/tree/00-overview.ipynb) | 149.165.171.243 |
+| [Alejandra Garcia](http://149.165.171.153:8000/lab/tree/00-overview.ipynb) | 149.165.171.153 |
+| [Alejandro Rosales](http://149.165.172.179:8000/lab/tree/00-overview.ipynb) | 149.165.172.179 |
+| [Amanda Saravia-Butler](http://149.165.169.4:8000/lab/tree/00-overview.ipynb) | 149.165.169.4 |
+| [Anahy Garza](http://149.165.171.254:8000/lab/tree/00-overview.ipynb) | 149.165.171.254 |
+| [Angel Meza](http://149.165.174.127:8000/lab/tree/00-overview.ipynb) | 149.165.174.127 |
+| [Benny Lee](http://149.165.169.233:8000/lab/tree/00-overview.ipynb) | 149.165.169.233 |
+| [Brian Oakley](http://149.165.174.148:8000/lab/tree/00-overview.ipynb) | 149.165.174.148 |
+| [Carolina Perez](http://149.165.173.154:8000/lab/tree/00-overview.ipynb) | 149.165.173.154 |
+| [Christopher Bui](http://149.165.169.252:8000/lab/tree/00-overview.ipynb) | 149.165.169.252 |
+| [Cyndi Nguyen](http://149.165.168.191:8000/lab/tree/00-overview.ipynb) | 149.165.168.191 |
+| [Daphne Mendoza](http://149.165.169.163:8000/lab/tree/00-overview.ipynb) | 149.165.169.163 |
+| [Dyanna Jimenez](http://149.165.173.238:8000/lab/tree/00-overview.ipynb) | 149.165.173.238 |
+| [Eduardo Barragan](http://149.165.174.204:8000/lab/tree/00-overview.ipynb) | 149.165.174.204 |
+| [Elissa Martinez](http://149.165.168.213:8000/lab/tree/00-overview.ipynb) | 149.165.168.213 |
+| [Fabian Rios](http://149.165.173.68:8000/lab/tree/00-overview.ipynb) | 149.165.173.68 |
+| [Gus](http://149.165.175.80:8000/lab/tree/00-overview.ipynb) | 149.165.175.80 |
+| [Irene Ngo](http://149.165.169.52:8000/lab/tree/00-overview.ipynb) | 149.165.169.52 |
+| [James Araiza](http://149.165.175.201:8000/lab/tree/00-overview.ipynb) | 149.165.175.201 |
+| [Janette Dzul](http://149.165.172.125:8000/lab/tree/00-overview.ipynb) | 149.165.172.125 |
+| [Jenifer Alvarez Isidoro](http://149.165.168.74:8000/lab/tree/00-overview.ipynb) | 149.165.168.74 |
+| [Maricarmen Amador](http://149.165.172.188:8000/lab/tree/00-overview.ipynb) | 149.165.172.188 |
+| [Maritza Lopez](http://149.165.169.196:8000/lab/tree/00-overview.ipynb) | 149.165.169.196 |
+| [Mike Lee](http://149.165.170.17:8000/lab/tree/00-overview.ipynb) | 149.165.170.17 |
+| [Naomi L Moreno](http://149.165.175.16:8000/lab/tree/00-overview.ipynb) | 149.165.175.16 |
+| [Oscar ](http://149.165.173.94:8000/lab/tree/00-overview.ipynb) | 149.165.173.94 |
+| [Patrick Krug](http://149.165.172.246:8000/lab/tree/00-overview.ipynb) | 149.165.172.246 |
+| [Raul Diaz](http://149.165.175.221:8000/lab/tree/00-overview.ipynb) | 149.165.175.221 |
+| [Roberto Castillo](http://149.165.172.83:8000/lab/tree/00-overview.ipynb) | 149.165.172.83 |
+| [Shiva](http://149.165.169.101:8000/lab/tree/00-overview.ipynb) | 149.165.169.101 |
+| [Taylor Garcia](http://149.165.169.232:8000/lab/tree/00-overview.ipynb) | 149.165.169.232 |
+| [Xiuhnel Zein](http://149.165.171.87:8000/lab/tree/00-overview.ipynb) | 149.165.171.87 |
 
 <!--
 backups
-
+| [](http://149.165.173.78:8000/lab/tree/00-overview.ipynb) | 149.165.173.78 |
+| [](http://149.165.170.127:8000/lab/tree/00-overview.ipynb) | 149.165.170.127 |
+| [](http://149.165.171.122:8000/lab/tree/00-overview.ipynb) | 149.165.171.122 |
 -->
