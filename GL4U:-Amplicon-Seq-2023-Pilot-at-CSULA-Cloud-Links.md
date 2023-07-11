@@ -36,7 +36,7 @@ This page holds links for accessing the cloud computers we will be using through
 | [Lisa Guan](http://149.165.155.85:8000/lab/tree/00-overview.ipynb) | 149.165.155.85 |
 | [Maricarmen Amador](http://149.165.172.188:8000/lab/tree/00-overview.ipynb) | 149.165.172.188 |
 | [Maritza Lopez](http://149.165.169.196:8000/lab/tree/00-overview.ipynb) | 149.165.169.196 |
-| [Mike Lee](http://149.165.170.17:8000/lab/tree/00-overview.ipynb) | 149.165.170.17 |
+| [Mike Lee](http://149.165.154.132:8000/lab/tree/00-overview.ipynb) | 149.165.154.132 |
 | [Nahlat Zein](http://149.165.170.127:8000/lab/tree/00-overview.ipynb) | 149.165.170.127 |
 | [Naomi L Moreno](http://149.165.175.16:8000/lab/tree/00-overview.ipynb) | 149.165.175.16 |
 | [Oscar ](http://149.165.171.122:8000/lab/tree/00-overview.ipynb) | 149.165.171.122 |
@@ -49,4 +49,5 @@ This page holds links for accessing the cloud computers we will be using through
 
 <!--
 backups
+149.165.153.166
 -->
