@@ -32,10 +32,12 @@ This page holds links for accessing the cloud computers we will be using through
 | [James Araiza](http://149.165.175.201:8000/lab/tree/00-overview.ipynb) | 149.165.175.201 |
 | [Janette Dzul](http://149.165.172.125:8000/lab/tree/00-overview.ipynb) | 149.165.172.125 |
 | [Jenifer Alvarez Isidoro](http://149.165.168.74:8000/lab/tree/00-overview.ipynb) | 149.165.168.74 |
+| [Joshua Carrillo](http://149.165.173.78:8000/lab/tree/00-overview.ipynb) | 149.165.173.78 |
 | [Lisa Guan](http://149.165.155.85:8000/lab/tree/00-overview.ipynb) | 149.165.155.85 |
 | [Maricarmen Amador](http://149.165.172.188:8000/lab/tree/00-overview.ipynb) | 149.165.172.188 |
 | [Maritza Lopez](http://149.165.169.196:8000/lab/tree/00-overview.ipynb) | 149.165.169.196 |
 | [Mike Lee](http://149.165.170.17:8000/lab/tree/00-overview.ipynb) | 149.165.170.17 |
+| [Nahlat Zein](http://149.165.170.127:8000/lab/tree/00-overview.ipynb) | 149.165.170.127 |
 | [Naomi L Moreno](http://149.165.175.16:8000/lab/tree/00-overview.ipynb) | 149.165.175.16 |
 | [Oscar ](http://149.165.173.94:8000/lab/tree/00-overview.ipynb) | 149.165.173.94 |
 | [Patrick Krug](http://149.165.172.246:8000/lab/tree/00-overview.ipynb) | 149.165.172.246 |
@@ -47,7 +49,5 @@ This page holds links for accessing the cloud computers we will be using through
 
 <!--
 backups
-| [](http://149.165.173.78:8000/lab/tree/00-overview.ipynb) | 149.165.173.78 |
-| [](http://149.165.170.127:8000/lab/tree/00-overview.ipynb) | 149.165.170.127 |
 | [](http://149.165.171.122:8000/lab/tree/00-overview.ipynb) | 149.165.171.122 |
 -->
