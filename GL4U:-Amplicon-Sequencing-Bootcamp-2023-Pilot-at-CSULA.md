@@ -57,7 +57,7 @@ The scheduled breaks for each day are:
 | 10:00 am - 11:30 am | **GL4U: Intro** <br> Intro Notebooks continued <br> **GL4U: Amplicon Seq** <br> [Amplicon Sequencing Overview Lecture (pdf)](https://figshare.com/ndownloader/files/41445657)|
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | **GL4U: Amplicon Seq** <br> Amplicon Sequencing Notebooks |
-| 1:00 pm - 2:00 pm | **Group Picture!** <br> Lunch |
+| 1:00 pm - 2:00 pm | Lunch |
 | 2:00 pm - 3:00 pm | **GL4U: Amplicon Seq** <br> Amplicon Sequencing Notebooks continued |
 | 3:00 pm - | Informal discussion |
 
@@ -68,7 +68,7 @@ The scheduled breaks for each day are:
 | 10:00 am - 11:30 am | **GL4U: Amplicon Seq** <br> [Amplicon Sequencing Processing and Analysis Appendix Lecture (pdf)](https://figshare.com/ndownloader/files/41448186) <br> Informal discussion |
 | 11:30 am - 11:45 am | Break |
 | 11:45 am - 1:00 pm | JPL Planetary Protection Seminar |
-| 1:00 pm - 2:00 pm | Lunch |
+| 1:00 pm - 2:00 pm | **Group Picture!** <br> Lunch |
 | 2:00 pm - 3:00 pm | [Discussion of utilizing ACCESS Cloud-computing Resources](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Seq-2023-Pilot-ACCESS-Request-and-Content-Setup) |
 
 ---
