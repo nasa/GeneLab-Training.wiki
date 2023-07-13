@@ -7,11 +7,12 @@ This page holds links for accessing the cloud computers we will be using through
 
 **To access your cloud computer, find your name in the table below and click on it.** To open it in a new tab and keep this page here, use `CMD + click` on Mac or `CTRL + click` on Windows. After you are finished, you don't need to worry about shutting anything down. You can just close the browser tab and it will be there in the same state when we return.
 
+> These will be available until Thursday, July 20th, at 5:00 PM PT.
 
 | Name | IP |
 |---|:---:|
 | [Aaron Cruz](http://149.165.171.243:8000/lab/tree/00-overview.ipynb) | 149.165.171.243 |
-| [Alejandra Garcia](http://149.165.171.153:8000/lab/tree/00-overview.ipynb) | 149.165.171.153 |
+| [Alejandra Garcia](http://149.165.155.85:8000/lab/tree/00-overview.ipynb) | 149.165.155.85 |
 | [Alejandro Rosales](http://149.165.172.179:8000/lab/tree/00-overview.ipynb) | 149.165.172.179 |
 | [Amanda Saravia-Butler](http://149.165.169.4:8000/lab/tree/00-overview.ipynb) | 149.165.169.4 |
 | [Anahy Garza](http://149.165.171.254:8000/lab/tree/00-overview.ipynb) | 149.165.171.254 |
@@ -33,7 +34,7 @@ This page holds links for accessing the cloud computers we will be using through
 | [Janette Dzul](http://149.165.172.125:8000/lab/tree/00-overview.ipynb) | 149.165.172.125 |
 | [Jenifer Alvarez Isidoro](http://149.165.168.74:8000/lab/tree/00-overview.ipynb) | 149.165.168.74 |
 | [Joshua Carrillo](http://149.165.173.78:8000/lab/tree/00-overview.ipynb) | 149.165.173.78 |
-| [Lisa Guan](http://149.165.155.85:8000/lab/tree/00-overview.ipynb) | 149.165.155.85 |
+| [Lisa Guan](http://149.165.153.166:8000/lab/tree/00-overview.ipynb) | 149.165.153.166 |
 | [Maricarmen Amador](http://149.165.172.188:8000/lab/tree/00-overview.ipynb) | 149.165.172.188 |
 | [Maritza Lopez](http://149.165.169.196:8000/lab/tree/00-overview.ipynb) | 149.165.169.196 |
 | [Mike Lee](http://149.165.154.132:8000/lab/tree/00-overview.ipynb) | 149.165.154.132 |
@@ -49,5 +50,10 @@ This page holds links for accessing the cloud computers we will be using through
 
 <!--
 backups
-149.165.153.166
+149.165.170.154
+149.165.168.139
+-->
+
+<!--
+| [Alejandra Garcia](http://149.165.171.153:8000/lab/tree/00-overview.ipynb) | 149.165.171.153 |
 -->
