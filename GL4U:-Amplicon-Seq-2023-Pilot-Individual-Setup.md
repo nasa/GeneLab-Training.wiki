@@ -1,4 +1,4 @@
-This page details one path to setup the required environment for running the GL4U Amplicon Seq 2023 Pilot Jupyter notebooks. The processing is light enough to be run on a typical laptop. It requires a Unix-like environment and utilizes [conda](https://docs.conda.io/en/latest/) for installing all required tools as detailed below. 
+This page details one path to set up the required environment for running the GL4U Amplicon Seq 2023 Pilot Jupyter notebooks. The processing is light enough to be run on a typical laptop. It requires a Unix-like environment and utilizes [conda](https://docs.conda.io/en/latest/) for installing all required tools as detailed below. 
 
 We will be helping folks who want to do this during the bootcamp, but if you try to pursue this later and run into any issues, feel free to reach out to Mike (Mike.Lee@nasa.gov) and/or Amanda (Amanda.M.Saravia-Butler@nasa.gov) for help 🙂
 
