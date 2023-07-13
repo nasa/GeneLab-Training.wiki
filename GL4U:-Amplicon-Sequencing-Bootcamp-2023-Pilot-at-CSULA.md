@@ -19,6 +19,16 @@ Links to accessing the National Science Foundation (NSF) Advanced Cyberinfrastru
 
 ---
 
+## Requesting ACCESS resources and how to set up for teaching
+Information on requesting ACCESS resources for teaching these bootcamp materials can be found on [this page](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Seq-2023-Pilot-ACCESS-Request-and-Content-Setup). 
+
+---
+
+## Individual computer setup 
+Information on how to set up an environment on a local computer capable of running the Jupyter notebooks can be found on [this page](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Seq-2023-Pilot-Individual-Setup).
+
+---
+
 ## Schedule 
 
 The scheduled breaks for each day are: 
