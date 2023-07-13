@@ -20,7 +20,7 @@ The process is detailed below, but all that is required for submitting a request
 #### Primary resources utilized
 
 - [**ACCESS**](https://access-ci.org/) - an NSF-funded program that we apply to in order to get cloud-computing resources
-- [**Jetstream2**](https://jetstream-cloud.org/) - one of the primary computing infrastructures ACCESS works with
+- [**Jetstream2**](https://jetstream-cloud.org/) - one of the primary computing infrastructures ACCESS works with (and the one most suitable for requests like this)
 - [**Exosphere**](https://jetstream2.exosphere.app/exosphere/) - a web-interface for managing Jetstream2 computing resources
 
 ---
