@@ -85,7 +85,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 
 <br>
 
-### <a name="day4"></a> Day 5: Saturday, 05 October
+### <a name="day5"></a> Day 5: Saturday, 05 October
 | **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
 |:--------------|:-------------:|:--------------|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 4 |   |
