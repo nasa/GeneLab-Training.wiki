@@ -1,0 +1,99 @@
+<h2>Welcome to the main page for the GeneLab for Colleges and Universities (GL4U) RNA Sequencing (RNAseq) Virtual Bootcamp 2024!</h2>
+
+This course will be held virtually via Microsoft Teams over two consecutive weekends: <br>
+Friday, 27-Sept-2024 to Sunday, 29-Sept-2024, and Friday, 04-Oct-2024 to Saturday, 05-Oct-2024 
+
+The course utilizes lectures and hands-on coding in Jupyter Notebooks (JNs). It begins with the GL4U: Introduction Modules, which includes an overview of [NASA Space Biology](https://science.nasa.gov/biological-physical/programs/space-biology), [NASA Open Life Sciences](https://osdr.nasa.gov/bio/) and the [Open Science Data Repository (OSDR)](https://osdr.nasa.gov/bio/repo/), [GeneLab](https://genelab.nasa.gov/), and key foundational coding skills and concepts related to bioinformatics and working with sequencing data. Then it moves onto the GL4U: RNAseq Modules, which provides an overview of RNA sequencing and hands-on processing of samples derived from the [Rodent Research - 1](https://www.nasa.gov/ames/space-biosciences/rodent-research-1-spacex-4/) mission, [OSD-104](https://osdr.nasa.gov/bio/repo/data/studies/OSD-104), using the [GeneLab RNA Sequencing Data Processing Pipeline](https://github.com/nasa/GeneLab_Data_Processing/blob/master/RNAseq/Pipeline_GL-DPPD-7101_Versions/GL-DPPD-7101-F.md) followed by analysis and visualization of the processed data.
+
+Lecture materials and JNs are linked in the schedule below (_coming soon_).
+
+### Schedule Links
+- [Day 1: Friday, 27-Sept-2024](#day1)
+- [Day 2: Saturday, 28-Sept-2024](#day2)
+- [Day 3: Sunday, 29-Sept-2024](#day3)
+- [Day 4: Friday, 04-Oct-2024](#day4)
+- [Day 5: Saturday, 05-Oct-2024](#day5)
+
+---
+
+## Schedule 
+
+The scheduled bootcamp times, including breaks, for each day are: <br>
+<br>
+**Bootcamp times:**
+8am - 3pm PDT | 9am - 4pm MDT | 10am - 5pm CDT
+- **Morning break**: 930am - 945am PDT | 1030am - 1045am MDT | 1130am - 1145am CDT
+- **Lunch break**: 11am - noon PDT | noon - 1pm MDT | 1pm - 2pm CDT
+- **Afternoon break**: 130pm - 145pm PDT | 230pm - 245pm MDT | 330pm - 345pm CDT
+
+> **NOTE**  
+> Lecture materials and JNs are linked below (_coming soon_).
+
+### <a name="day1"></a> Day 1: Friday, 27 September
+| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+|:--------------|:-------------:|:--------------|
+| 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Introduction |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />NASA Space Biology, OSDR, GeneLab Intro Lecture |   |
+| 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: Intro** <br />NASA Space Biology, OSDR, GeneLab Intro Lecture <br />Command-Line, R, Jupyter Intro Lecture |   |
+| 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />Unix Intro JN |   |
+| 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: Intro** <br />Unix Intro JN<br />R Intro JN |   |
+
+<br>
+
+### <a name="day2"></a> Day 2: Saturday, 28 September
+| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+|:--------------|:-------------:|:--------------|
+| 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 1 |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />R Intro JN |   |
+| 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: Intro** <br />Short Read Sequencing Overview Lecture <br />Sequencing Data QC JN |   |
+| 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />Sequencing Data QC JN <br />**GL4U: RNAseq** <br />RNAseq Overview Lecture |   |
+| 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />RNAseq Overview Lecture <br />RNAseq Processing JN |   |
+
+<br>
+
+### <a name="day3"></a> Day 3: Sunday, 29 September
+| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+|:--------------|:-------------:|:--------------|
+| 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 2 |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />RNAseq Processing JN |   |
+| 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />RNAseq Overview Lecture |   |
+| 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />RNAseq Processing JN |   |
+| 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />RNAseq Overview Lecture <br />RNAseq Processing JN |   |
+
+<br>
+
+### <a name="day4"></a> Day 4: Friday, 04 October
+| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+|:--------------|:-------------:|:--------------|
+| 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Days 1-3 |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />RNAseq Overview Lecture <br />Statistics Intro Lecture |   |
+| 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />Statistics Intro Lecture |   |
+| 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />RNAseq Analysis JN |   |
+| 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />RNAseq Analysis JN |   |
+
+<br>
+
+### <a name="day4"></a> Day 5: Saturday, 05 October
+| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+|:--------------|:-------------:|:--------------|
+| 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 4 |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />Statistics Intro Lecture |   |
+| 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />RNAseq Analysis JN |   |
+| 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />RNAseq Analysis JN |   |
+| 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />RNAseq Analysis JN <br />**Bootcamp Wrap-Up** <br />Post-Bootcamp Survey <br />Closing Remarks |   |
+
