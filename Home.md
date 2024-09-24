@@ -10,5 +10,6 @@ This wiki currently holds information regarding specific training bootcamps [Gen
 
 ## GL4U Bootcamps  
 - [GL4U: Amplicon Sequencing 2023 Pilot at CSULA](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Sequencing-Bootcamp-2023-Pilot-at-CSULA)  
+- [GL4U: RNAseq 2024 Virtual Bootcamp]()
 
 ---
