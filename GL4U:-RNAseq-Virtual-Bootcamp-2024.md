@@ -34,11 +34,11 @@ Lecture materials and JNs are linked in the schedule below (_coming soon_).
 
 **GL4U: Introduction Modules**
 - To run the 4 GL4U Intro JNs listed in the schedule below, follow the instructions on the [GL4U_Intro_2024 GitHub branch](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/README.md). 
-  > _Note: The links in the schedule below are only to the JNs. These JNs are not able to be run unless they are accessed through GitPod as instructed in the [GL4U_Intro_2024 GitHub branch README.md](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/README.md)._  
+  > _**NOTE**: The links in the schedule below are only to the JNs. These JNs are not able to be run unless they are accessed through GitPod as instructed in the [GL4U_Intro_2024 GitHub branch README.md](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/README.md)._  
 
 **GL4U: RNAseq Modules**
 - To run the 2 GL4U RNAseq JNs listed in the schedule below, follow the instructions on the [GL4U_RNAseq_2024 GitHub branch](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/README.md). 
-  > _Note: The links in the schedule below are only to the JNs. These JNs are not able to be run unless they are accessed through GitPod as instructed in the [GL4U_RNAseq_2024 GitHub branch README.md](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/README.md)._  
+  > _**NOTE**: The links in the schedule below are only to the JNs. These JNs are not able to be run unless they are accessed through GitPod as instructed in the [GL4U_RNAseq_2024 GitHub branch README.md](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/README.md)._  
 
 
 ---
@@ -53,8 +53,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 - **Lunch break**: 11am - noon PDT | noon - 1pm MDT | 1pm - 2pm CDT
 - **Afternoon break**: 130pm - 145pm PDT | 230pm - 245pm MDT | 330pm - 345pm CDT
 
-> **NOTE**  
-> Lecture materials and JNs are linked below (_coming soon_).
+> _**NOTE**: Lecture materials and JNs are linked below._
 
 ### <a name="day1"></a> Day 1: Friday, 27 September
 | **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
