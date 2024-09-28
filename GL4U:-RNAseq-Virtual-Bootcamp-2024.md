@@ -77,9 +77,9 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
 | 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) |   |
 | 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
-| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) |   |
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
-| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) <br />[Sequencing data QC JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/04-sequencing-data-QC.ipynb) |   |
 
 <br>
 
