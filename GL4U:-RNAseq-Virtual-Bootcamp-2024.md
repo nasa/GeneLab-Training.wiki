@@ -61,7 +61,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Introduction |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[NASA, SMD, Space Biology, OSDR, GeneLab Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/NASA_SB_OSDR_GL_Intro_2024_compressed.pdf) |   |
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
-| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: Intro** <br />[NASA, SMD, Space Biology, OSDR, GeneLab Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/NASA_SB_OSDR_GL_Intro_2024_compressed.pdf) <br />[Command-Line, R, Jupyter Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/CL_R_Jupyter_Intro_2024.pdf) | **GL4U: Intro** <br />[Command-Line, R, Jupyter Intro Recording](https://youtu.be/_MjKGokkbkg) |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: Intro** <br />[NASA, SMD, Space Biology, OSDR, GeneLab Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/NASA_SB_OSDR_GL_Intro_2024_compressed.pdf) <br />[Command-Line, R, Jupyter Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/CL_R_Jupyter_Intro_2024.pdf) | **GL4U: Intro** <br />[Command-Line, R, Jupyter Intro Lecture Recording](https://youtu.be/_MjKGokkbkg) |
 | 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
 | noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />[Jupyter Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/01-jupyter-intro.ipynb) <br />[Unix Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/02-unix-intro.ipynb) |   |
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
@@ -71,7 +71,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 
 ### <a name="day2"></a> Day 2: Saturday, 28 September
 | **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
-|:--------------|:-------------:|:--------------|
+|:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 1 |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[Unix Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/02-unix-intro.ipynb) |   |
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
@@ -79,13 +79,13 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 | 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
 | noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) |   |
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
-| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: Intro** <br />[R Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/03-R-intro.ipynb) <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) | **GL4U: Intro** <br />[Short Read Sequencing Overview Lecture Recording]() |
 
 <br>
 
 ### <a name="day3"></a> Day 3: Sunday, 29 September
 | **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
-|:--------------|:-------------:|:--------------|
+|:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 2 |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/Short_Read_Sequencing_Overview_2024_compressed.pdf) |   |
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
