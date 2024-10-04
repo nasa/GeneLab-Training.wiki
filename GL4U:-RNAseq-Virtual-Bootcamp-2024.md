@@ -108,7 +108,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 | noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/RNAseq_Overview_2024_compressed.pdf) <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) |   |
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
 | 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) |   |
-| HOMEWORK | **GL4U: RNAseq** <br />[Statistics Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_Statistics_Overview_2024_compressed.pdf) |   |
+| HOMEWORK | **GL4U: RNAseq** <br />[Statistics Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_Statistics_Overview_2024_compressed.pdf) | **GL4U: RNAseq** <br />[Statistics Overview Lecture Recording](https://youtu.be/1T-cH58h0ZQ) |
 
 <br>
 
