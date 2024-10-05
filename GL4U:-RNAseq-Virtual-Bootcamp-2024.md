@@ -124,3 +124,44 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
 | 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />[RNAseq Analysis JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/02-RNAseq_analysis.ipynb) <br />**Bootcamp Wrap-Up** <br />Post-Bootcamp Survey <br />Closing Remarks |   |
 
+<br>  
+
+## Criteria for receiving a certificate of completion
+> _**IMPORTANT**: Do NOT complete the post-bootcamp survey until you have completed ALL lectures and ALL hands on activities (JNs) for BOTH the GL4U: Introduction module set and the GL4U: RNAseq module set._
+
+**Send an e-mail to Amanda (amanda.m.saravia-butler@nasa.gov) verifying that you have completed all of the GL4U: Introduction content, all of the GL4U: RNAseq content listed below, and that you have completed the post-bootcamp survey:**  
+> Note: If you missed any one of the live sessions covering the content below, you will have to watch the recordings of the lectures you missed and complete the Jupyter Notebooks (JNs) that you missed. Each lecture recording is linked to in the schedule above, all recordings will be available on Sunday, 10/6/2024.    
+
+<br> 
+
+**GL4U: Introduction Certificate of Completion**  
+
+- GL4U: Intro Lectures:
+  - NASA, SMD, Space Biology Overview
+  - OSDR and GeneLab Overview
+  - Command-Line, R, and Jupyter Intro
+  - Short Read Sequencing Overview 
+
+- GL4U: Intro JNs:
+  - 01-jupyter-intro.ipynb
+  - 02-unix-intro.ipynb
+  - 03-R-intro.ipynb
+  - 04-sequencing-data-QC.ipynb 
+
+<br>
+
+**GL4U: RNAseq Certificate of Completion**  
+
+- GL4U: RNAseq Lectures:
+  - RNA Sequencing (RNAseq) Overview
+  - Statistics Overview
+
+- GL4U: RNAseq JNs:
+  - 01-RNAseq_processing.ipynb
+  - 02-RNAseq_analysis.ipynb
+
+<br>
+
+**GL4U Post-Bootcamp Survey**  
+
+AFTER you have successfully completed all of BOTH the GL4U: Intro content and the GL4U: RNAseq content listed above (either live or on your own by watching the recordings and completing the hands-on JNs), click on [this link](https://docs.google.com/forms/d/e/1FAIpQLSf0pBnz7tb1bpSaB_gORJpRju5Lc6vT0mOC_3IcO1IlyrgsRA/viewform) and complete the post-bootcamp survey.
