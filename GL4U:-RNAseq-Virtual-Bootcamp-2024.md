@@ -130,7 +130,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 > _**IMPORTANT**: Do NOT complete the post-bootcamp survey until you have completed ALL lectures and ALL hands on activities (JNs) for BOTH the GL4U: Introduction module set and the GL4U: RNAseq module set._
 
 **Send an e-mail to Amanda (amanda.m.saravia-butler@nasa.gov) verifying that you have completed all of the GL4U: Introduction content, all of the GL4U: RNAseq content listed below, and that you have completed the post-bootcamp survey:**  
-> Note: If you missed any one of the live sessions covering the content below, you will have to watch the recordings of the lectures you missed and complete the Jupyter Notebooks (JNs) that you missed. Each lecture recording is linked to in the schedule above, all recordings will be available on Sunday, 10/6/2024.    
+> Note: If you missed any one of the live sessions covering the content below, you will have to watch the recordings of the lectures you missed and complete the Jupyter Notebooks (JNs) that you missed. Each lecture recording is linked to in the schedule above.    
 
 <br> 
 
