@@ -56,7 +56,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 > _**NOTE**: Lecture materials and JNs are linked below._
 
 ### <a name="day1"></a> Day 1: Friday, 27 September
-| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+| **Time**       | **Activity**        | **Video Recording**         |
 |:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Introduction |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[NASA, SMD, Space Biology Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/GL4U_Intro_NASA_SMD_SB_Overview_2024_compressed.pdf) <br />[OSDR and GeneLab Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/GL4U_Intro_OSDR_GL_Overview_2024_compressed.pdf) | **GL4U: Intro** <br />[NASA, SMD, Space Biology Overview Lecture Recording](https://youtu.be/U8nJH_g0h9M) <br />[OSDR and GeneLab Overview Lecture Recording](https://youtu.be/STEe4BxVW3s) |
@@ -70,7 +70,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 <br>
 
 ### <a name="day2"></a> Day 2: Saturday, 28 September
-| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+| **Time**       | **Activity**        | **Video Recording**         |
 |:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 1 |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[Unix Intro JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_JNs/02-unix-intro.ipynb) |   |
@@ -84,7 +84,7 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 <br>
 
 ### <a name="day3"></a> Day 3: Sunday, 29 September
-| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
+| **Time**       | **Activity**        | **Video Recording**         |
 |:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 2 |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: Intro** <br />[Short Read Sequencing Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/GL4U_Intro_Lectures/GL4U_Intro_Short_Read_Sequencing_Overview_2024_compressed.pdf) | **GL4U: Intro** <br />[Short Read Sequencing Overview Lecture Recording](https://youtu.be/Ua03wlUmBqk) |
@@ -98,25 +98,25 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 <br>
 
 ### <a name="day4"></a> Day 4: Friday, 04 October
-| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
-|:--------------|:-------------:|:--------------|
+| **Time**       | **Activity**        | **Video Recording**       |
+|:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Days 1-3 |   |
 | 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) |   |
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
-| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) |   |
+| 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) | **GL4U: RNAseq** <br />[RNAseq Overview Lecture Recording, part 2 of 3](https://youtu.be/CD7c0wWk0-k) |
 | 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
-| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) |   |
+| noon - 130pm PDT <br />1pm - 230pm MDT <br />2pm - 330pm CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) | **GL4U: RNAseq** <br />[RNAseq Overview Lecture Recording, part 2 of 3](https://youtu.be/CD7c0wWk0-k) |
 | 130pm - 145pm PDT <br />230pm - 245pm MDT <br />330pm - 345pm CDT | BREAK |   |
-| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) |   |
+| 145pm - 3pm PDT <br />245pm - 4pm MDT <br />345pm - 5pm CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) | **GL4U: RNAseq** <br />[RNAseq Overview Lecture Recording, part 2 of 3](https://youtu.be/CD7c0wWk0-k) |
 | HOMEWORK | **GL4U: RNAseq** <br />[Statistics Intro Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_Statistics_Overview_2024_compressed.pdf) | **GL4U: RNAseq** <br />[Statistics Overview Lecture Recording](https://youtu.be/1T-cH58h0ZQ) |
 
 <br>
 
 ### <a name="day5"></a> Day 5: Saturday, 05 October
-| **Time**       | **Activity**        | **Video Recording** (_coming soon_)        |
-|:--------------|:-------------:|:--------------|
+| **Time**       | **Activity**        | **Video Recording**         |
+|:--------------|:-------------:|:--------------:|
 | 8am - 815am PDT <br />9am - 915am MDT <br />10am - 1015am CDT | Questions from Day 4 |   |
-| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) |   |
+| 815am - 930am PDT <br />915am - 1030am MDT <br />1015am - 1130am CDT | **GL4U: RNAseq** <br />[RNAseq Overview Lecture](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_Lectures/GL4U_RNAseq_RNAseq_Overview_2024_compressed.pdf) <br />[RNAseq Processing JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/01-RNAseq_processing.ipynb) | **GL4U: RNAseq** <br />[RNAseq Overview Lecture Recording, part 3 of 3](https://youtu.be/lPGTtNqqbt4) |
 | 930am - 945am PDT <br />1030am - 1045am MDT <br />1130am - 1145am CDT | BREAK |   |
 | 945am - 11am PDT <br />1045am - noon MDT <br />1145am - 1pm CDT | **GL4U: RNAseq** <br />[RNAseq Analysis JN](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/GL4U_RNAseq_JNs/02-RNAseq_analysis.ipynb) |   |
 | 11am - noon PDT <br />noon - 1pm MDT <br />1pm - 2pm CDT | LUNCH |   |
@@ -137,12 +137,12 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 **GL4U: Introduction Certificate of Completion**  
 
 - GL4U: Intro Lectures:
-  - NASA, SMD, Space Biology Overview
-  - OSDR and GeneLab Overview
-  - Command-Line, R, and Jupyter Intro
-  - Short Read Sequencing Overview 
+  - [NASA, SMD, Space Biology Overview](https://youtu.be/U8nJH_g0h9M)
+  - [OSDR and GeneLab Overview](https://youtu.be/STEe4BxVW3s)
+  - [Command-Line, R, and Jupyter Intro](https://youtu.be/_MjKGokkbkg)
+  - [Short Read Sequencing Overview](https://youtu.be/Ua03wlUmBqk) 
 
-- GL4U: Intro JNs:
+- [GL4U: Intro JNs](https://github.com/nasa/GeneLab-Training/blob/GL4U_Intro_2024/README.md):
   - 01-jupyter-intro.ipynb
   - 02-unix-intro.ipynb
   - 03-R-intro.ipynb
@@ -154,9 +154,12 @@ The scheduled bootcamp times, including breaks, for each day are: <br>
 
 - GL4U: RNAseq Lectures:
   - RNA Sequencing (RNAseq) Overview
-  - Statistics Overview
+    - [Part 1](https://youtu.be/cuhEp_cHlWg)
+    - [Part 2](https://youtu.be/CD7c0wWk0-k)
+    - [Part 3](https://youtu.be/lPGTtNqqbt4)
+  - [Statistics Overview](https://youtu.be/1T-cH58h0ZQ)
 
-- GL4U: RNAseq JNs:
+- [GL4U: RNAseq JNs](https://github.com/nasa/GeneLab-Training/blob/GL4U_RNAseq_2024/README.md):
   - 01-RNAseq_processing.ipynb
   - 02-RNAseq_analysis.ipynb
 
