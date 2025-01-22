@@ -5,7 +5,7 @@ Friday, 27-Sept-2024 to Sunday, 29-Sept-2024, and Friday, 04-Oct-2024 to Saturda
 
 The course utilizes lectures and hands-on coding in Jupyter Notebooks (JNs). It begins with the GL4U: Introduction Modules, which includes an overview of [NASA Space Biology](https://science.nasa.gov/biological-physical/programs/space-biology), [NASA Open Life Sciences](https://osdr.nasa.gov/bio/) and the [Open Science Data Repository (OSDR)](https://osdr.nasa.gov/bio/repo/), [GeneLab](https://www.nasa.gov/osdr-genelab-about/), and key foundational coding skills and concepts related to bioinformatics and working with sequencing data. Then it moves onto the GL4U: RNAseq Modules, which provides an overview of RNA sequencing and hands-on processing of samples derived from the [Rodent Research - 1](https://www.nasa.gov/ames/space-biosciences/rodent-research-1-spacex-4/) mission, [OSD-104](https://osdr.nasa.gov/bio/repo/data/studies/OSD-104), using the [GeneLab RNA Sequencing Data Processing Pipeline](https://github.com/nasa/GeneLab_Data_Processing/blob/master/RNAseq/Pipeline_GL-DPPD-7101_Versions/GL-DPPD-7101-F.md) followed by analysis and visualization of the processed data.
 
-Lecture materials and JNs are linked in the schedule below (_coming soon_).
+Lecture materials and JNs are linked in the schedule below.
 
 ### Schedule Links
 - [Day 1: Friday, 27-Sept-2024](#day1)
