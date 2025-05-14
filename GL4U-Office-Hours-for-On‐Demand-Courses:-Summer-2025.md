@@ -33,10 +33,10 @@
 Office hours will be held on Mondays and Thursdays from **6/9/2025 - 8/11/2025**.
 
 **Mondays from 730am - 9am PT**
-- Monday meeting link: 
+- [Monday meeting link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjVmYTU2YjMtZGMxOS00MTU2LTljNWEtZjZhMDI2ZDFmM2Ri%40thread.v2/0?context=%7b%22Tid%22%3a%227005d458-45be-48ae-8140-d43da96dd17b%22%2c%22Oid%22%3a%22bbb58189-a5fb-4d72-8d4e-4a53ed9434c7%22%7d) 
 
 **Thursdays from 3pm - 430pm PT**
-- Thursday meeting link: 
+- [Thursday meeting link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NmE4MTg2MzUtOThiZS00ZTZlLWE4MTktNGJhMzdmNTg1NTIw%40thread.v2/0?context=%7b%22Tid%22%3a%227005d458-45be-48ae-8140-d43da96dd17b%22%2c%22Oid%22%3a%22bbb58189-a5fb-4d72-8d4e-4a53ed9434c7%22%7d) 
 
 _Note: The same topics will be covered both days each week._
 
