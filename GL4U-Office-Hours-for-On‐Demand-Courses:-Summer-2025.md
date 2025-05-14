@@ -47,7 +47,7 @@ _Note: The same topics will be covered both days each week._
 
 ## Weekly Topics Covered
 
-| **Week**      | **Course**    | **Lectures (_to watch beforehand_)**   | **Hands-on Activities (_covered during OH_)   |
+| **Week**      | **Course**    | **Lectures (_to watch beforehand_)**   | **Hands-on Activities (_covered during OH_)** |
 |:--------------|:-------------:|:---------------------------------------|:----------------------------------------------|
 | Week 1 <br />(6/9) | GL4U: Intro | Lectures 1-3 | Hands-on Activities 1-3: GitPod, Jupyter, Unix Intro |
 | Week 2 <br />(6/16) | GL4U: Intro | Lectures 1-3 | Hands-on Activity 4: R Intro |
