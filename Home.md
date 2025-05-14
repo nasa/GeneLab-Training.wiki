@@ -15,7 +15,7 @@ This wiki currently holds information regarding specific training bootcamps [Gen
 <br>
 
 ## GL4U Office Hours for On-Demand Courses  
-- [Summer 2025]()
+- [Summer 2025](https://github.com/nasa/GeneLab-Training/wiki/GL4U-Office-Hours-for-On%E2%80%90Demand-Courses:-Summer-2025)
   - Courses covered:
     - GL4U: Introduction
     - GL4U: RNA Sequencing  
