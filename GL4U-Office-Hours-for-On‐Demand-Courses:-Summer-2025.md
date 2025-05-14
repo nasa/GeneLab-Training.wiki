@@ -1,5 +1,9 @@
 [GeneLab for Colleges and Universities (GL4U)](https://www.nasa.gov/reference/gl4u-training-resources/) is hosting live office hours for their [on-demand courses](https://www.nasa.gov/gl4u-on-demand-courses/) during Summer, 2025. Office hours will consist of open Q&A and walkthroughs of the hands-on activities for each module covered in the GL4U: Introduction and GL4U: RNA Sequencing courses on Canvas.
 
+<br>
+
+---
+
 ## Course Requirements
 
 **Create a Canvas account (if you don't already have one):**
@@ -7,8 +11,8 @@
 - If you don't already have an account, go to [https://canvas.instructure.com/login/canvas/register](https://canvas.instructure.com/login/canvas/register) to create a free Canvas account.
 
 **Enroll in the GL4U courses on Canvas:**
-- Click here to enroll in the GL4U: Introduction course.
-- Click here to enroll in the GL4U: RNA Sequencing course. 
+- [Click here](https://canvas.instructure.com/enroll/63FHH6) to enroll in the GL4U: Introduction course.
+- [Click here](https://canvas.instructure.com/enroll/KYXWN6) to enroll in the GL4U: RNA Sequencing course. 
 
 **Create a GitHub account (if you don't already have one):**
 - During each course we will be using [GitPod](https://www.gitpod.io/), which offers free monthly compute resources using your [GitHub](https://github.com/) account. 
@@ -20,6 +24,9 @@
 - Completion of high-school biology is required.
   > _Some college-level course work in molecular biology will help make the material easier to digest._   
 
+<br>
+
+---
 
 ## Office Hours Schedule
 
@@ -34,9 +41,24 @@ Office hours will be held on Mondays and Thursdays from **6/9/2025 - 8/11/2025**
 _Note: The same topics will be covered both days each week._
 
 
+<br>
+
+---
+
 ## Weekly Topics Covered
 
 | **Week**      | **Course**    | **Lectures (_to watch beforehand_)**   | **Hands-on Activities (_covered during OH_)   |
 |:--------------|:-------------:|:---------------------------------------|:----------------------------------------------|
 | Week 1 (6/9) | GL4U: Intro | Lectures 1-3 | Hands-on Activities 1-3: GitPod, Jupyter, Unix Intro |
+| Week 2 (6/16) | GL4U: Intro | Lectures 1-3 | Hands-on Activity 4: R Intro |
+| Week 3 (6/23) | GL4U: Intro | Lecture 4 | Hands-on Activity 5: Sequencing Data QC |
+| Week 4 (6/30) | GL4U: Intro | Lectures 1-4 | Wrap-up / Review All Hands-on Activities |
+| Week 5 (7/7) | GL4U: RNAseq | Lecture 1 | Hands-on Activity 1: RNAseq Preprocessing |
+| Week 6 (7/14) | GL4U: RNAseq | Lecture 2 | Hands-on Activity 2: RNAseq Processing |
+| Week 7 (7/21) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis |
+| Week 8 (7/28) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis (continued) |
+| Week 9 (8/4) | GL4U: RNAseq | Lectures 1-4 | Wrap-up / Review Hands-on Activities 1-3 |
+| Week 10 (8/11) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activity 4: RNAseq Analysis On Any OSD Dataset |
+
+
 
