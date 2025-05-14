@@ -14,8 +14,11 @@ This wiki currently holds information regarding specific training bootcamps [Gen
 
 <br>
 
-## GL4U On-Demand Courses  
-- [GL4U: Introduction 2024]  
+## GL4U Office Hours for On-Demand Courses  
+- [Summer 2025]()
+  - Courses covered:
+    - GL4U: Introduction
+    - GL4U: RNA Sequencing  
 
 
 ---
