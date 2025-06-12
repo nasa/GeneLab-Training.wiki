@@ -8,7 +8,7 @@
 
 **Create a Canvas account (if you don't already have one):**
 - The GL4U courses are offered on Canvas.
-- If you don't already have an account, go to [https://canvas.instructure.com/login/canvas/register](https://canvas.instructure.com/login/canvas/register) to create a free Canvas account.
+- If you don't already have an account, go to [https://canvas.instructure.com/login/canvas/register](https://canvas.instructure.com/login/canvas/register) to create a free Canvas _Teacher_ account.
 
 **Enroll in the GL4U courses on Canvas:**
 - [Click here](https://canvas.instructure.com/enroll/63FHH6) to enroll in the GL4U: Introduction course.
