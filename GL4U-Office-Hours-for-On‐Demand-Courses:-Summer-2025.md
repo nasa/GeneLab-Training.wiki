@@ -52,13 +52,13 @@ _Note: The same topics will be covered both days each week._
 | Week 1 <br />(6/9) | GL4U: Intro | Lectures 1-3 | Hands-on Activities 1-2: GitPod, Jupyter |
 | Week 2 <br />(6/16) | GL4U: Intro | Lectures 1-3 | Hands-on Activity 3: Unix Intro |
 | Week 3 <br />(6/23) | GL4U: Intro | Lectures 1-3 | Hands-on Activity 3: Unix Intro |
-| Week 4 <br />(6/30) | GL4U: Intro | Lectures 1-4 | Hands-on Activities 4-5: R Intro, Sequencing Data QC; Wrap-up / Review All Hands-on Activities |
-| Week 5 <br />(7/7) | GL4U: RNAseq | Lecture 1 | Hands-on Activity 1: RNAseq Preprocessing |
-| Week 6 <br />(7/14) | GL4U: RNAseq | Lecture 2 | Hands-on Activity 2: RNAseq Processing |
-| Week 7 <br />(7/21) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis |
-| Week 8 <br />(7/28) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis (continued) |
-| Week 9 <br />(8/4) | GL4U: RNAseq | Lectures 1-4 | Wrap-up / Review Hands-on Activities 1-3 |
-| Week 10 <br />(8/11) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activity 4: RNAseq Analysis On Any OSD Dataset |
+| Week 4 <br />(6/30) | GL4U: Intro | Lectures 1-3 | Hands-on Activity 4: R Intro |
+| Week 5 <br />(7/7) | GL4U: Intro | Lectures 1-4 | Hands-on Activities 4-5: R Intro, Sequencing Data QC; Wrap-up / Review All Hands-on Activities |
+| Week 6 <br />(7/14) | GL4U: RNAseq | Lecture 1 | Hands-on Activity 1: RNAseq Preprocessing |
+| Week 7 <br />(7/21) | GL4U: RNAseq | Lecture 2 | Hands-on Activity 2: RNAseq Processing |
+| Week 8 <br />(7/28) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis |
+| Week 9 <br />(8/4) | GL4U: RNAseq | Lectures 3-4 | Hands-on Activity 3: RNAseq Analysis (continued) |
+| Week 10 <br />(8/11) | GL4U: RNAseq | Lectures 1-4 | Wrap-up / Review Hands-on Activities 1-3 |
 
 
 
