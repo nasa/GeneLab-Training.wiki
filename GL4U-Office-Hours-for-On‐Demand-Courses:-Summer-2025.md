@@ -57,8 +57,9 @@ _Note: The same topics will be covered both days each week._
 | Week 6 <br />(7/14) | GL4U: RNAseq | Lecture 1 | Hands-on Activity 1: RNAseq Preprocessing |
 | Week 7 <br />(7/21) | GL4U: RNAseq | Lecture 1 | Hands-on Activity 1: RNAseq Preprocessing (continued) |
 | Week 8 <br />(7/28) | GL4U: RNAseq | Lectures 1-2 | Hands-on Activities 1-2: RNAseq Preprocessing and Processing |
-| Week 9 <br />(8/4) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activities 2-3: RNAseq Processing and Analysis |
-| Week 10 <br />(8/11) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activity 3: RNAseq Analysis and Wrap-up / Review Hands-on Activities 1-3 |
+| Week 9 <br />(8/4) | GL4U: RNAseq | Lectures 1-3 | Hands-on Activities 2: RNAseq Processing |
+| Week 10 <br />(8/11) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activity 3: RNAseq Analysis |
+| Week 11 <br />(8/18) | GL4U: RNAseq | Lectures 1-4 | Hands-on Activity 3: RNAseq Analysis and Wrap-up / Review Hands-on Activities 1-3 |
 
 
 
